@@ -1,0 +1,28 @@
+baseURL = "https://ramondugarte41-dev.github.io/haltera-project/"
+title = "Haltera Project"
+defaultContentLanguage = "es"
+defaultContentLanguageInSubdir = true
+
+[languages]
+  [languages.es]
+    languageName = "Español"
+    contentDir = "content/es"
+    weight = 1
+  [languages.en]
+    languageName = "English"
+    contentDir = "content/en"
+    weight = 2
+  [languages.pt]
+    languageName = "Português"
+    contentDir = "content/pt"
+    weight = 3
+
+[params]
+  description = "Haltera Project"
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[sitemap]
+  changefreq = "weekly"

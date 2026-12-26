@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ramondugarte41-dev.github.io/haltera-project/sitemap.xml
