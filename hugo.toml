@@ -32,3 +32,31 @@ defaultContentLanguageInSubdir = true
 
 [sitemap]
   changefreq = "weekly"
+
+[languages.es.menu]
+  [[languages.es.menu.main]]
+    name = "Ensayos"
+    pageRef = "/posts"
+    weight = 10
+  [[languages.es.menu.main]]
+    name = "Sobre"
+    pageRef = "/sobre"
+    weight = 20
+[languages.en.menu]
+  [[languages.en.menu.main]]
+    name = "Essays"
+    pageRef = "/posts"
+    weight = 10
+  [[languages.en.menu.main]]
+    name = "About"
+    pageRef = "/sobre"
+    weight = 20
+[languages.pt.menu]
+  [[languages.pt.menu.main]]
+    name = "Ensaios"
+    pageRef = "/posts"
+    weight = 10
+  [[languages.pt.menu.main]]
+    name = "Sobre"
+    pageRef = "/sobre"
+    weight = 20
