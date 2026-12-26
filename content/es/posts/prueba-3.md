@@ -4,7 +4,7 @@ date: 2026-12-23
 description: "Texto de juguete para probar la presentación del feed."
 tags: ["prueba"]
 cover:
-  image: "/images/prueba-3.jpg"
+  image: "/images/prueba-3.svg"
   alt: "Imagen de prueba 3"
 ---
 
