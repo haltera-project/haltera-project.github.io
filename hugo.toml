@@ -1,5 +1,6 @@
 baseURL = "https://ramondugarte41-dev.github.io/haltera-project/"
 title = "Haltera Project"
+theme = "PaperMod"
 defaultContentLanguage = "es"
 defaultContentLanguageInSubdir = true
 
@@ -19,6 +20,11 @@ defaultContentLanguageInSubdir = true
 
 [params]
   description = "Haltera Project"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
 
 [outputs]
   home = ["HTML", "RSS"]
